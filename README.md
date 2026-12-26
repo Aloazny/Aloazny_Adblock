@@ -1,7 +1,7 @@
 # Aloazny 自用规则
-### 自动更新(2026-12-26 12:44:46)
+### 自动更新(2026-12-27 01:22:27)
 
-> ### 补充规则 ( 2.1w )
+> ### 补充规则 ( 5.3k )
 <details>
 <summary>点击查看补充规则订阅链接</summary>
 <li> <a href="https://raw.githubusercontent.com/Aloazny/Aloazny_Adblock/main/Rules/Adblock_attach.txt" target="_blank" > GITHUB链接 </a> </li>
@@ -9,7 +9,7 @@
 <li> <a href="https://www.gitlink.org.cn/api/Aloazny/Aloazny_Adblock/raw/Rules/Adblock_attach.txt?ref=main" target="_blank" > Gitlink订阅链接 </a> </li>
 </details>
 
-> ### 中文规则 ( 4.7w )
+> ### 中文规则 ( 3.1w )
 <details>
 <summary>点击查看中文规则订阅链接</summary>
 <li> <a href="https://raw.githubusercontent.com/Aloazny/Aloazny_Adblock/main/Rules/Adblock_Chinese.txt" target="_blank" > GITHUB链接 </a> </li>
@@ -17,7 +17,7 @@
 <li> <a href="https://www.gitlink.org.cn/api/Aloazny/Aloazny_Adblock/raw/Rules/Adblock_Chinese.txt?ref=main" target="_blank" > Gitlink订阅链接 </a> </li>
 </details>
 
-> ### 移动端规则 ( 9.9w )
+> ### 移动端规则 ( 8.4w )
 <details>
 <summary>点击查看移动端规则订阅链接</summary>
 <li> <a href="https://raw.githubusercontent.com/Aloazny/Aloazny_Adblock/main/Rules/Adblock.txt" target="_blank" > GITHUB链接 </a> </li>
