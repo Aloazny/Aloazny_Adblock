@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
-! Checksum: zR/pBJigm+4xf3lI67VVPg
+! Checksum: C4rjKo2NhT9ztQ2hSp1NpQ
 ! Title: Aloazny attach fiter
-! Version: 20270102032851
+! Version: 20270102125814
 ! Expires: 12 hours (update frequency)
-! Last modified: 2027-01-02 03:28:51
-! Total Count: 21553
-! Blocked Filters: 21553
+! Last modified: 2027-01-02 12:58:14
+! Total Count: 21555
+! Blocked Filters: 21555
 ! Description: 合并混合规则的补充规则，轻量规则，可作为补充规则使用。
 ! Homepage: https://github.com/Aloazny/Aloazny_Adblock
 ! GitHub Homepage: https://github.com/Aloazny/Aloazny_Adblock
@@ -21132,7 +21132,7 @@ zzyiwan.com##div[style="width: 100%; overflow: hidden; padding-top: 0px; positio
 ~xxgxw.com##div[id^="C"][style*="height:"][class^="C"]
 ! >>>>>> 通用Css规则 结束 <<<<<<
 
-! >>>>>> 放行白名单 · 447 <<<<<<
+! >>>>>> 放行白名单 · 449 <<<<<<
 #@##adblocktest
 139.com#@#.header-advertisement
 18-comic.work,18-comicblade.art,18-comicblade.club,18-comicblade.org,18-comicblade.xyz,18-comicfreedom.org,18-comicfreedom.xyz,18-comicstellar.art,18-comicstellar.xyz,18comic-c104.me,18comic-erdtree.xyz,18comic-gura.xyz,18comic-zzz.one,18comic.org,18comic.vip,jm-comic1.cc,jm-comic2.cc,jmcomic.me,jmcomic1.city,jmcomic1.group,jmcomic1.me,jmcomic1.win,jmcomic2.me#@#.col-lg-3.col-xs-6 > .well
@@ -21530,7 +21530,7 @@ hanime.tv,inbox.io,pbs.org,tap4porn.cc#@#.banner-ad
 hanime1.cfdhanime1.icu,hanime1.fit,hanime1.fun,hanime1.icu,hanime1.ink,hanime1.me,hanime1.men#@#iframe[src*=".magsrv.com/"]
 hanime1.cfdhanime1.icu,hanime1.fit,hanime1.fun,hanime1.icu,hanime1.ink,hanime1.me,hanime1.men#@#iframe[src^="https://creative."][src*="/widgets/"]
 hanime1.me#@#[class*="juicyads"]
-hax.co.id#@#.ad-wrapper
+hax.co.id,lequipe.fr#@#.ad-wrapper
 hentaicomic.ru#@#.Flagrow-Ads-under-header
 hentaicomic.ru#@#.pcd_ad
 hkcards.com#@##ad-slot
@@ -21540,6 +21540,8 @@ iwin.com#@##sponsorText
 japscan.lol#@#.ad_slot
 javhd.pics,mail.google.com,mediafire.com#@#.ads
 jyshare.com#@#script + script + style + div[id]
+lequipe.fr#@#.ad-slot
+lequipe.fr#@#.ad-unit:not(.textads)
 liga.net#@#div[id^="div-gpt-ad"]
 m.bilibili.com#@#div > div:not([style]):not([id]) > div[style="position: relative;"]:not([id])
 m.sohu.com#@#a[href="javascript:void(0);"]
